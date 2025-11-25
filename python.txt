@@ -1,0 +1,196 @@
+python
+
+https://app.zoom.us/wc/85476079806/join?fromPWA=1&tk=GmzN0km11tLpijI-A3J53asa_NqI7xD8rlviYdwmMj0.DQkAAAAT5sV4vhZzclVDdmpiSFJuQ3l6R0tLVVV6MGp3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=cA7hC1OTSZan3vxMTHI8dg.1761226223672.1726ea2fbfd8659e0ad3812e6516980a&_x_zm_rhtaid=676
+
+telegram: codewithsatishgupta(notes)
+email:paythonbygupta@gmail.com
+
+Python & Full Stack Python @ 7:00 PM (IST) by Mr.Satish Gupta
+Day-1 https://youtu.be/CXN364hNrgQ
+Day-2 https://youtu.be/gF8tKln6F0k
+Day-3 https://youtu.be/MzDXQERv-_g
+Day-4 https://youtu.be/yPpqvL9uNz4
+Day-5 https://youtu.be/FbSw1KFBI_8
+Day-6 https://youtu.be/N4VUwFqKAE4
+Day-7 https://youtu.be/vwMUoVp0-K4
+Day-8 https://youtu.be/Gcc4dhyPjEI
+Day-9 https://youtu.be/5naIdswiW04
+
+PowerBI
+https://app.zoom.us/wc/join/84534758914?fromPWA=1&tk=SHFdZjmfBcbj1dtghfPDHS4EwK6ViRtFfxHn9FoqPy4.DQkAAAATrqoOAhZtV2ZSc05oM1JsT3I1LWlTdGdpdkt3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=cA7hC1OTSZan3vxMTHI8dg.1761226223672.1726ea2fbfd8659e0ad3812e6516980a&_x_zm_rhtaid=676
+
+
+789456
+
+
+
+https://app.zoom.us/wc/84373943731/join?fromPWA=1&tk=qlr7IOGIFDCSdNVu_qx-NOhF8TUuvS5JEChuontPHT8.DQkAAAATpRQ1sxY5ZEFpYkhhQVJRMjhZaFowTUpvWjZRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=Cy5rk5-ISPiTCZGuxbe5vw.1762398852219.b95e5282b3a726769b4875c90949f874&_x_zm_rhtaid=289
+
+Numpy, Pandas & Matplotllib @ 7:30 AM (IST) by Mr.Mahesh
+ Day-1 https://youtu.be/NKFarArmAJQ
+ Day-2 https://youtu.be/DqtL_PyQ88U
+ Day-3 https://youtu.be/r7XMUPAH4iE
+Day-4 https://youtu.be/HNBAVsU81HM
+Day-5 https://youtu.be/-KeL0I0tTcM
+
+https://app.zoom.us/wc/81306155619/join?fromPWA=1&tk=hNS120zCIUTu7wrvmmExWQjSajFoktb0dGrxAA6NhD4.DQkAAAAS7jl6YxZDcXpNQlNZUVFINlQ0TkFqMEwySFpRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=YNBzn_yvSP6kcwd3tV7OvA.1762486648232.344bf53eb96b94cae09f4c5a6dc6d4f0&_x_zm_rhtaid=595
+
+
+
+https://app.zoom.us/wc/81306155619/join?fromPWA=1&tk=wqs3xj-m4aRhlqkTg-cljvICvtQ-Ym-h_3vbeC4u9j0.DQkAAAAS7jl6YxZCUnBDdEZzdVR0R19pOC0tR2dmZlVnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=U0hJH4y9RWyb8Uxheh-lcA.1762742390272.0c54288fac924034c6072daddca97095&_x_zm_rhtaid=316
+
+Data Analytics & Business Analytics @ 9:00 AM (IST) by Mr.Manohar
+=If(AND(B2>=700,C2>=50000,NOT(D2="Yes")),"Yes","No)
+ Data Analytics & Business Analytics @ 9:00 AM (IST) by Mr.Manohar
+Day-1 https://youtu.be/nVyoLsl3KOU
+Day-2 https://youtu.be/Ox80SEKOvuM
+Day-3 https://youtu.be/sNOK5TADBNY
+Day-4 https://youtu.be/-W4-axXQjC8
+Day-5 https://youtu.be/WaA8QUHQUSQ
+Day-6 https://youtu.be/q1nElKMXiGM
+Day-7 https://youtu.be/QTquVaKqedo
+Day-8 https://youtu.be/PPeuZhGB_8I
+Day-9 https://youtu.be/iJmvB_GdPZE
+
+https://us06web.zoom.us/webinar/register/WN_nmaUA64ORIiAcMDlPYW4pg?_x_zm_rtaid=oYBxpZ-cQeGj73zvFYRPZw.1762773689363.f3aed223e2b4fe8df239077d00c58be6&_x_zm_rhtaid=501
+
+https://www.tiobe.com/tiobe-index/
+https://statisticstimes.com/tech/top-computer-languages.php
+
+NumPy & Pandas @ 09:00 AM by Mr. K V Rao sir
+https://app.zoom.us/wc/84300771345/join?fromPWA=1&tk=HI0hsAkN2ctIA8uT8x2sRe36wmCoeG_LM0B5lLQYtTI.DQkAAAAToLewERZHcFJrc09vTlMzbXhLR1hxdFY1M05RAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=LFd0rphyTU-DOczadmy3lw.1762832439328.6bee9c0febbd1e64b43d673b2e55e7e6&_x_zm_rhtaid=58
+
+Day-1 https://youtu.be/R_Lsu-WjVTc
+Day-2 https://youtu.be/bTesWIDhA38
+Day-3 https://youtu.be/4VUBuTZ9BKc
+Day-4 https://youtu.be/KrylmbvoODA
+Day-5 https://youtu.be/TqU4psOv9IQ
+Day-6 https://youtu.be/AShxDUu5zS4
+Day-7 https://youtu.be/Cs7Exdd9rxo
+Day-8 https://youtu.be/H4v2jQ82PHc
+Day-9 https://youtu.be/8Y94XHx6BD0
+
+
+https://drive.google.com/drive/folders/1Diyy4rEyzhxr7NcugyNdEd_vuoqIWhMC
+
+
+NumPy & Pandas @ 11:00 AM by Mr. K V Rao sir
+https://app.zoom.us/wc/88323722954/join?fromPWA=1&tk=tElxkwScYdy8tw-0tnPXsVjHjW1_Xd27apHPyeCCY2w.DQkAAAAUkIEOyhZwZWpNVHpCRFJUQzJGZmZlSVVpUmVBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=L1dVhB_WSEi8mjA5SuEdkw.1762928972818.710c10614d93d4e41dbd8006ee9c11d6&_x_zm_rhtaid=544
+
+ Day-1 https://youtu.be/P2EPe9JG6sc
+ Day-2 https://youtu.be/Yl7NR9hrKRk
+
+https://drive.google.com/drive/folders/1Diyy4rEyzhxr7NcugyNdEd_vuoqIWhMC
+
+Power BI with Adv SQL @ 4:30 PM (IST) by Ms.Sravanthi
+Day-1 https://youtu.be/FajfanhCt-0
+Day-2 https://youtu.be/JSTux9Jxlco
+Day-3 https://youtu.be/oUzB_nxeg1g
+Day-4 https://youtu.be/JoBqYgwGPqA
+Day-5 https://youtu.be/kpHBv-VzdvE 
+
+https://app.zoom.us/wc/85333741247/join?fromPWA=1&tk=mRBCcBcAP46NHYFqn9vUIY4EqE32rspYLdHqD0eT0G8.DQkAAAAT3kmOvxYtdUhiTjg4VlFKMkd4VEdVaW1sd19BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=HQ5c5R2mTtmhwAkVJYvbnw.1762943804035.6058d2aece66a92ea4d41006470853ad&_x_zm_rhtaid=547
+
+Split
+Merge Queries
+Append Queries
+Merge column
+consolidate
+Grouping
+
+
+https://app.zoom.us/wc/86831487191/join?fromPWA=1&tk=P_HMWc3HL0QElbjL9o8-IXYNg2GAYXmHA1GyisTMdBc.DQkAAAAUN49Y1xZxbWdyLXh4aVNBNmFZMVNqRk52Mm9RAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&_x_zm_rtaid=bVFB9m2lQTOIyDph_omAKg.1763726553284.b33424b51af9c86765189fc1082ef704&_x_zm_rhtaid=382
+
+Power BI with Adv SQL @ 5:30 PM (IST) by Ms.Sravanthi
+
+Day-1 https://youtu.be/Ni9NEWbvgiM
+Day-2 https://youtu.be/wW2v3eDLx7A
+
+
+
+http://localhost:8888/tree
+
+https://www.youtube.com/watch?v=5fd55F_I7ic
+
+
+https://www.linkedin.com/learning/sql-data-reporting-and-analysis-18082247/don-t-let-your-reporting-system-hold-you-back?courseClaim=AQFvC_gFltX2vAAAAZp7qq82G6XlDJnGSJkYtkyQ2WkQOLB-qMWNm2euxPl2M9jBDK0mlTuctd4A-4vSi5f-iotCxTBL90yN19m9h9h-sBh7ZUQgh8x8RYT_UiXo7MWCS1G4xI7IrGsXWRhdmumhWiBX12U6ycHkInfPJvPPOrAsTQ7WKDl3L7iWHfi3QrALls2LkWwzoadmv_QtHopDXAT8tCy6Dwmf8MbFrZDCA15QzTfr-PoMY5A-pBN3m5clFGX1YvJTDIM3CbtmJpTXBAr09Ugz2tXt1nmwItSIRU1j8F6VyMvhvBmDKDbm5ZsJtSMNa1Bz2QeD8nA9bgU2zJu_hIS7FMV4zOnYYFWQHHNJysDv8pGg2etewEU_IiT5pW60I3PoJ8I8Z83oyvGhULFha2GqkmLYYj11dxUadO11TOhpv66Klxgf4qryw5__wjci0fzSrJ2jszVgZ9sovSPOsKcfpF6V9cEBfC-lNYbnpT638SEZnjfyBu96PzEgw0mbk1K97wtUZgJlB5dlQkx1RQyTibUOxjxK6FQ8Hn7J8HcuINZZc-KY0Hs4B0nQwJ9bDze6-ftz6lY26iFJjtLNJNooQnBer-4-IOEj78Ef0472il4Up06td79Vd9jL8A4caFkTDoHimELSX7VLl8CsVjthFAEy2zdw-tJkpWthb79gBjMG4xh8t0wq32UZfBFCT-MXaJT9X2eevDnf4hysd09MUpaJ_K8Uz1znnAarnFJiAZLOrRRyGtQxWRAnLeS3CENUg8aBMhXmR8mTweRXDFdsbMoUQBZYgTjxAwgA2adRXVt1nN9rBkrDVabQCXBb2xsq8FvD21bvJTnFN--h4WivpLu4C8gmWn-cN8sAUHj_GBTC9bXx3yjUo0wXUqmD6x-XPEOMnVLMN3nctZB9pPGJ-xDH2ndbdixTBIir2Z9cRWrhqUp5lMOK3pzxUSC1GhstzPzs34weag1gKS5SvEI-xgHH9TLyYNvfZYVtfIwCi1jBtrOS-maaD1zrSiC0XhNs7jh5X0StMHNLOQz3iFlbAOCtP24Xw1LqoidpprcjSXtRKhMJTREvQzl59KX58tT8_7JLhQuhJuDPgZb1vhSMnZziAISwT17yiB6h97nVQrWvuqMrJQNeOw&resume=false
+
+
+
+Generative AI & Agentic AI @ 5:30 PM (IST) by Mr.Prakash Senapathi
+
+https://www.youtube.com/watch?v=vOIGoVEtAfk
+Day 1: https://youtu.be/FstXAG5czbo
+Day-2 https://youtube.com/live/oKzJ5BE8vVc?feature=share
+Day-3 https://youtu.be/Hgx5S1JNbTA
+
+
+https://github.com/kodigitaccount/2026-ROADMAP-FOR-ADVANCE-ML-AI-GENERATIVE-AI-AGENTIC-AI
+
+google deepmind
+Antigravity
+
+
+2Days Recording
+
+Day1: https://www.youtube.com/watch?v=PBAfL60LyE8&t=1349s
+
+Day2: https://www.youtube.com/watch?v=oKzJ5BE8vVc&t=2460s
+AreefAdmin Nit to Everyone
+AN
+*AI *Gen Ai ,Agen Ai With Python* demo session *5:30pm*
+by *Mr. Prakash Senapathi Sir*
+
+*Backup Videos:*
+Day 1: https://youtu.be/FstXAG5czbo
+Day-2 https://youtube.com/live/oKzJ5BE8vVc?feature=share
+
+*📂Drive Link:* https://drive.google.com/drive/u/0/folders/18jHbEiaw6SSBZEuKmioWqM1bjV0no0Y7
+Ai, Gen Ai, & Agen Ai Course Content 
+
+https://drive.google.com/file/d/1exu8puL2HWJTKxtqy60qut9xw8QZCWWJ/view?usp=sharing
+k prakash senapati to Everyone
+KP
+https://github.com/kodigitaccount/google-antigravity_-ide
+
+Pre screen interaction round with Satish
+ AI-Powered PHP Developer
+
+KP
+1- AREPL for python
+
+2- AutoDocstring - Python Docstring Generator
+
+3- Cline
+
+4- Code Runner
+
+5- CodeSnap
+
+6- Docker
+
+7- GitHub copilot
+
+8- Jupyter 
+
+9- Markdown pdf
+
+10- Office viewer
+
+11- Pdf viewer
+
+12- Python extension pack
+
+
+Janaki Nit to Everyone
+12:07:34 PM
+JN
+Day-1 https://youtu.be/ASWq9mx0Bak
+
+Day-2 https://youtu.be/7_M5mXeIXa0
+
+Day-3 https://youtu.be/7qwDpycxzjQ
+
+Day-4 https://youtu.be/gu1K6HvLZXs
+
+Day-5 https://youtu.be/wHMJ_1cA5L0
